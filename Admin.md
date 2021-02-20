@@ -1,0 +1,1 @@
+Refer to: https://github.com/aaronrenner/phx_gen_auth
